@@ -6,7 +6,7 @@ A backend service that stores loan applicants and applications, cleans and analy
 
 **Tech:** Python, FastAPI, Pydantic, Pandas, NumPy, scikit-learn, SQLAlchemy, SQLite, pytest, Docker
 
-> This is a learning project trained on a public dataset. It is not a real lending system.
+> This is a learning project. It is trained on the public [Credit Risk Dataset](https://www.kaggle.com/datasets/laotse/credit-risk-dataset) (CC0: Public Domain), which simulates credit bureau data. It is not a real lending system.
 
 ## Setup (so far)
 
