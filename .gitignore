@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environment
+.venv/
+venv/
+
+# Local settings and secrets
+.env
+
+# Generated files (re-created by the scripts)
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+*.db
+logs/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
